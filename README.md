@@ -159,12 +159,15 @@ IDs das plataformas: 1 a 40. IDs de módulos são únicos globalmente: 1 a 1600.
   - `src/test/`: os testes descritos acima.
 - `docs/DESAFIO.md`: enunciado.
 - `docs/estudo/`: material de estudo escrito durante o desafio (veja a seção "Material de estudo", no fim).
+- `docs/prompts-ia.md`: os prompts usados com a IA.
 
 Versões fixadas para o exercício ser reproduzível: Spring Boot 3.5.3, Kotlin 2.2.20, DGS 10.2.1 e Gradle 8.14.3. Referência: [documentação oficial do DGS](https://netflix.github.io/dgs/).
 
 ## Material de estudo
 
-Em [docs/estudo/](docs/estudo/) está o material que produzi para entender o problema antes e durante a implementação:
+Usei IA (Claude Code) para entender os conceitos e apoiar a implementação. Os prompts que usei estão em [docs/prompts-ia.md](docs/prompts-ia.md).
+
+Em [docs/estudo/](docs/estudo/) está o material de estudo. As anotações em PDF são minhas. Os arquivos `.md` foram escritos pela IA a meu pedido, um por etapa, para eu consultar depois:
 
 | Arquivo | Conteúdo |
 | --- | --- |
