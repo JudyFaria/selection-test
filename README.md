@@ -168,7 +168,7 @@ Em [docs/estudo/](docs/estudo/) está o material que produzi para entender o pro
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| [anotações.pdf](docs/estudo/anota%C3%A7%C3%B5es.pdf) | Anotações feitas para entender o problema antes de implementar. Foram mantidas como escritas durante o estudo. |
+| [anotacoes.pdf](docs/estudo/anotacoes.pdf) | Anotações feitas para entender o problema antes de implementar. Foram mantidas como escritas durante o estudo. |
 | [01-conceitos.md](docs/estudo/01-conceitos.md) | GraphQL, DGS e o cálculo de paginação entre módulos. |
 | [02-rodando-o-projeto.md](docs/estudo/02-rodando-o-projeto.md) | Como subir a REST e o backend Kotlin antes de mudar código, e a armadilha do Java 25 com o Gradle. |
 | [03-implementando.md](docs/estudo/03-implementando.md) | A implementação em etapas (schema, resolver, paginação, erros e testes), com as armadilhas encontradas. |
