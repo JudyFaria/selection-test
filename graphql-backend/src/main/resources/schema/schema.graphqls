@@ -1,0 +1,45 @@
+type Query {
+    """
+    Página de fotos de uma plataforma, tratando os módulos como uma lista única,
+    ordenada por ID do módulo e depois por ID da foto (ambos crescentes).
+    Um offset além do total devolve página vazia.
+    """
+    platformPhotos(
+        "ID da plataforma."
+        platformId: ID!
+        
+        "Posição global da primeira foto da página. Inteiro >= 0."
+        offset: Int = 0
+        
+        "Quantidade máxima de fotos na página. Entre 1 e 200."
+        limit: Int = 50
+    
+    ): PhotoPage!
+}
+
+type PhotoPage {
+    "Fotos da página, na ordem global."
+    items: [Photo!]!
+    
+    "Total de fotos da plataforma (todos os módulos)."
+    total: Int!
+    
+    "Offset usado nesta página."
+    offset: Int!
+    
+    "Limite usado nesta página."
+    limit: Int!
+    
+    "Há mais fotos depois desta página? Para continuar, use offset + limit."
+    hasNextPage: Boolean!
+}
+
+type Photo {
+    id: ID!
+    
+    "ID do módulo ao qual a foto pertence."
+    moduleId: ID!
+    
+    name: String!
+    url: String!
+}
